@@ -1,5 +1,9 @@
 # x-cast
 
+![x-cast: watch livestreams from X on your Android TV](docs/header.jpg)
+
+<sub>Living room image is AI-generated. TV image: Starship Flight 5 liftoff, photo by [Steve Jurvetson](https://commons.wikimedia.org/wiki/File:SpaceX_Ignition_(54063834163).jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).</sub>
+
 ## Purpose
 Watch videos and **live broadcasts** from X (x.com) on your Android TV. The official X app on Android TV is gone and casting from the browser does not work, so x-cast adds a Cast button to every video on x.com in Chrome and plays it on your TV with a small companion app. Made with rocket launches in mind: SpaceX streams on X, full screen, on the big screen.
 
@@ -82,3 +86,5 @@ Copyright (C) 2026 aaamoeder
 This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version. See [LICENSE](LICENSE).
 
 Uses [Media3](https://github.com/androidx/media) (Apache-2.0) and [NanoHTTPD](https://github.com/NanoHttpd/nanohttpd) (BSD-3-Clause).
+
+The header image (`docs/header.jpg`) is not covered by the GPL: it contains a photo by Steve Jurvetson under [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), shown on an AI-generated background.
